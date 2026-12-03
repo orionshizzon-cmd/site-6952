@@ -58,6 +58,7 @@ import {
   SectionsTab,
   PhotoStepsTab,
 } from "./admin-content";
+import { DivulgacaoTab } from "./admin-divulgacao";
 import { CatalogAiTab } from "./admin-catalog";
 import { ImportListingTab } from "./admin-import";
 import { DealHunterTab } from "./admin-deal-hunter";
@@ -91,6 +92,7 @@ function AdminPage() {
   const [state, setState] = useState<"checking" | "ok">("checking");
   const [tab, setTab] = useState<
     | "produtos"
+    | "divulgacao"
     | "pedidos"
     | "concluidos"
     | "banners"
@@ -156,6 +158,9 @@ function AdminPage() {
           }`}
         >
           <Package className="h-4 w-4" /> Produtos
+        </button>
+        <button onClick={() => setTab("divulgacao")} className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold ${tab === "divulgacao" ? "bg-foreground text-background" : "border border-border"}`}>
+          <Megaphone className="h-4 w-4" /> Central de Divulgação
         </button>
         <button
           onClick={() => setTab("pedidos")}
@@ -258,6 +263,8 @@ function AdminPage() {
       <div className="mt-8">
         {tab === "produtos" ? (
           <ProductsTab />
+        ) : tab === "divulgacao" ? (
+          <DivulgacaoTab />
         ) : tab === "pedidos" ? (
           <OrdersTab />
         ) : tab === "concluidos" ? (
