@@ -1,0 +1,8 @@
+*
+!Dockerfile
+!api-server.js
+!package.json
+!assets/
+!assets/data.js
+!assets/finance.js
+!assets/recurrence.js

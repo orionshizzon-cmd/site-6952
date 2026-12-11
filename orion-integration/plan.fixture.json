@@ -1,0 +1,348 @@
+{
+  "schema": "orion.integration.fixture.v1",
+  "project_id": "rafa-laser-crescimento-digital-2026-12",
+  "project": "Crescimento Digital — Rafa Laser",
+  "timezone": "America/Fortaleza",
+  "suggested_start": "2026-12-14",
+  "duration_days": 30,
+  "notes": "Dados de teste, não importados. Esquema proposto, ainda não validado com a aplicação original. Prazos podem ser recalculados pelo day_offset.",
+  "metrics": [
+    "avaliações Google",
+    "nota média",
+    "visitas ao site",
+    "alcance Instagram",
+    "novos seguidores",
+    "contatos WhatsApp",
+    "orçamentos",
+    "vendas",
+    "faturamento",
+    "taxa de conversão"
+  ],
+  "baseline": {
+    "google_rating": 5.0,
+    "google_reviews": 6,
+    "verified": false
+  },
+  "tasks": [
+    {
+      "external_id": "1e6c0478-2a5a-5260-bfce-b503cf939379",
+      "title": "Revalidar nota e número de avaliações no Google",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2026-12-14",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 0
+    },
+    {
+      "external_id": "35466aab-576c-521e-8690-7763c9148a88",
+      "title": "Revisar informações comerciais no Google",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2026-12-14",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 0
+    },
+    {
+      "external_id": "12131b78-722b-5861-8a01-9926c1334664",
+      "title": "Atualizar perfil comercial",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2026-12-15",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 1
+    },
+    {
+      "external_id": "638c677c-3c18-51de-8789-5ec9744c5f36",
+      "title": "Publicar fotos dos melhores trabalhos",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2026-12-16",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 2
+    },
+    {
+      "external_id": "9644f8a8-07c6-5495-897f-ffdd5a6a6c20",
+      "title": "Cadastrar produtos e preços",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2026-12-17",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 3
+    },
+    {
+      "external_id": "38aa0d6b-1574-5029-9163-4bfe082ef6bc",
+      "title": "Adicionar link do catálogo",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2026-12-18",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 4
+    },
+    {
+      "external_id": "ba20d5d5-8d75-54f9-bb7b-6f615cc50263",
+      "title": "Criar link para solicitar avaliações",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2026-12-19",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 5
+    },
+    {
+      "external_id": "b336074d-5658-58f5-94bf-6e234bc0ed1f",
+      "title": "Registrar indicadores semanais: avaliações Google, nota média, visitas ao site, alcance Instagram, novos seguidores, contatos WhatsApp, orçamentos, vendas, faturamento, taxa de conversão",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2026-12-20",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 6
+    },
+    {
+      "external_id": "974f73cc-13b0-507c-b28b-e07a0109266c",
+      "title": "Solicitar avaliações genuínas aos clientes antigos",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2026-12-21",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 7
+    },
+    {
+      "external_id": "472741f0-9ee7-5405-b1c1-17e1daee567a",
+      "title": "Solicitar avaliações aos novos clientes",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2026-12-22",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 8
+    },
+    {
+      "external_id": "c6a91780-33f6-59ac-b466-33ddb7684ca7",
+      "title": "Responder aos comentários",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2026-12-23",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 9
+    },
+    {
+      "external_id": "bad2254a-7fae-582d-86a6-7c08ed3d155e",
+      "title": "Acompanhar meta de 50 avaliações",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2026-12-27",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 13
+    },
+    {
+      "external_id": "0fa46688-9ef0-5e4f-8b4c-4aff95851c33",
+      "title": "Registrar indicadores semanais: avaliações Google, nota média, visitas ao site, alcance Instagram, novos seguidores, contatos WhatsApp, orçamentos, vendas, faturamento, taxa de conversão",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2026-12-27",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 13
+    },
+    {
+      "external_id": "9c704073-11f7-5564-825b-bb3c7fd36a00",
+      "title": "Publicar vídeo de fotogravação",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2026-12-28",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 14
+    },
+    {
+      "external_id": "1f1a8a03-8a28-57b4-8de3-77d43c2d113e",
+      "title": "Publicar vídeo de personalização 360 graus",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2026-12-30",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 16
+    },
+    {
+      "external_id": "38cfe3d5-1798-5ec7-b136-45b4e5b74d24",
+      "title": "Publicar vídeo de bastidores da produção",
+      "category": "Rafa Laser",
+      "priority": "média",
+      "due_date": "2027-01-01",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 18
+    },
+    {
+      "external_id": "428e0208-d00c-5ed3-afc9-6405e6df54b5",
+      "title": "Selecionar depoimentos autorizados de clientes",
+      "category": "Rafa Laser",
+      "priority": "média",
+      "due_date": "2027-01-02",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 19
+    },
+    {
+      "external_id": "5401504b-48e7-59ff-9694-9f0db81eb0d9",
+      "title": "Publicar vídeo de produtos finalizados com depoimento autorizado, se disponível",
+      "category": "Rafa Laser",
+      "priority": "média",
+      "due_date": "2027-01-03",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 20
+    },
+    {
+      "external_id": "37dc1ffa-97d3-5f2b-9e95-26c5d5bfca83",
+      "title": "Registrar indicadores semanais: avaliações Google, nota média, visitas ao site, alcance Instagram, novos seguidores, contatos WhatsApp, orçamentos, vendas, faturamento, taxa de conversão",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2027-01-03",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 20
+    },
+    {
+      "external_id": "68f29932-1190-59e3-8b78-1c139ee7e5e7",
+      "title": "Melhorar posicionamento nas pesquisas do Google",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2027-01-04",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 21
+    },
+    {
+      "external_id": "a931ad3b-d85a-5b4b-b015-52c95202e9c8",
+      "title": "Publicar vídeo da produção normal — manter quatro vídeos na semana",
+      "category": "Rafa Laser",
+      "priority": "média",
+      "due_date": "2027-01-04",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 21
+    },
+    {
+      "external_id": "3eefc8d0-4284-553f-b318-b2cd66cd9897",
+      "title": "Otimizar catálogo",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2027-01-05",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 22
+    },
+    {
+      "external_id": "368aaacb-40dc-58c7-a5dd-62ef4f260573",
+      "title": "Revisar descrições dos produtos",
+      "category": "Rafa Laser",
+      "priority": "média",
+      "due_date": "2027-01-06",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 23
+    },
+    {
+      "external_id": "b2ba3085-289d-55cd-ba58-7b6e3e5caa1b",
+      "title": "Publicar vídeo da produção normal — manter quatro vídeos na semana",
+      "category": "Rafa Laser",
+      "priority": "média",
+      "due_date": "2027-01-06",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 23
+    },
+    {
+      "external_id": "d300487e-7021-5e80-9c59-66bcb433dcc0",
+      "title": "Otimizar palavra-chave: garrafas personalizadas em Imperatriz",
+      "category": "Rafa Laser",
+      "priority": "média",
+      "due_date": "2027-01-07",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 24
+    },
+    {
+      "external_id": "93dba78a-5336-59bb-b819-634d0187be19",
+      "title": "Otimizar palavra-chave: copos personalizados em Imperatriz",
+      "category": "Rafa Laser",
+      "priority": "média",
+      "due_date": "2027-01-08",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 25
+    },
+    {
+      "external_id": "b819f998-e54c-5229-b531-81dff0bb8c03",
+      "title": "Publicar vídeo da produção normal — manter quatro vídeos na semana",
+      "category": "Rafa Laser",
+      "priority": "média",
+      "due_date": "2027-01-08",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 25
+    },
+    {
+      "external_id": "14280f16-359f-5fe8-9dc2-95076237694d",
+      "title": "Otimizar palavra-chave: brindes personalizados em Imperatriz",
+      "category": "Rafa Laser",
+      "priority": "média",
+      "due_date": "2027-01-09",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 26
+    },
+    {
+      "external_id": "1b8cac06-19cb-5e03-80b9-618aa97702bc",
+      "title": "Otimizar palavra-chave: gravação a laser em Imperatriz",
+      "category": "Rafa Laser",
+      "priority": "média",
+      "due_date": "2027-01-10",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 27
+    },
+    {
+      "external_id": "63be121b-bd13-5cbc-a514-f893cb6ad839",
+      "title": "Registrar indicadores semanais: avaliações Google, nota média, visitas ao site, alcance Instagram, novos seguidores, contatos WhatsApp, orçamentos, vendas, faturamento, taxa de conversão",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2027-01-10",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 27
+    },
+    {
+      "external_id": "32454a89-6cd8-53ee-bba2-77f4b87af351",
+      "title": "Publicar vídeo da produção normal — manter quatro vídeos na semana",
+      "category": "Rafa Laser",
+      "priority": "média",
+      "due_date": "2027-01-10",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 27
+    },
+    {
+      "external_id": "9e7ff468-1a47-5226-899f-281d58d472f5",
+      "title": "Revisar resultados e próximos passos",
+      "category": "Rafa Laser",
+      "priority": "alta",
+      "due_date": "2027-01-11",
+      "status": "pendente",
+      "estimated_minutes": 15,
+      "day_offset": 28
+    }
+  ]
+}

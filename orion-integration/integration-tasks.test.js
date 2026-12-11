@@ -1,0 +1,24 @@
+'use strict';
+const assert=require('node:assert/strict');
+require('./assets/finance.js');require('./assets/recurrence.js');
+const data=require('./assets/data.js');
+const {createAdapter}=require('./integration-tasks.js');
+const fixture=require('./plan.fixture.json');
+const adapter=createAdapter(data,['loja']);
+let checks=0;function test(name,fn){fn();checks++;console.log('PASS '+name);}
+const task={id:'original-pessoal',title:'Tarefa pessoal existente',area:'pessoal',done:false,due:'2026-12-20',repeat:null,reminderTime:'',priority:'normal',skipped:false,createdAt:''};
+const state=data.empty();state.tasks=[task];state.orders=[{id:'pedido-1',client:'Cliente de teste',contact:'',product:'Copo',details:'',quantity:2,unitPrice:4000,paid:4000,stage:'producao',due:'2026-12-20',createdAt:''}];
+const before=JSON.stringify(state);const tasks=adapter.fromFixture(fixture);let created;
+test('convert all fixture tasks to original schema',()=>{assert.equal(tasks.length,fixture.tasks.length);assert.deepEqual(data.cleanTasks(tasks),tasks);});
+test('create batch preserves original state, orders, finances, settings',()=>{created=adapter.createMany(state,tasks);assert.equal(created.created,tasks.length);assert.equal(JSON.stringify(state),before);assert.deepEqual(created.state.orders,state.orders);assert.deepEqual(created.state.finances,state.finances);assert.deepEqual(created.state.settings,state.settings);assert.deepEqual(created.state.tasks[0],task);});
+test('identical resend produces no duplicates',()=>{const r=adapter.createMany(created.state,tasks);assert.equal(r.created,0);assert.equal(r.existing,tasks.length);assert.equal(r.state.tasks.length,tasks.length+1);});
+test('list excludes personal tasks',()=>assert.equal(adapter.list(created.state).length,tasks.length));
+test('edit then complete task',()=>{let r=adapter.edit(created.state,tasks[0].id,{title:'Título revisado',priority:'normal'});r=adapter.complete(r.state,tasks[0].id);assert.equal(r.task.done,true);assert.equal(r.task.title,'Título revisado');assert.equal(created.state.tasks[1].done,false);});
+test('scope blocks edits and completion of personal tasks',()=>{assert.throws(()=>adapter.complete(state,task.id));assert.throws(()=>adapter.edit(state,task.id,{title:'X'}));assert.throws(()=>adapter.createMany(state,[task]));});
+test('partial invalid batch leaves original untouched',()=>{const raw=JSON.stringify(created.state);assert.throws(()=>adapter.createMany(created.state,[{...tasks[0],id:'new'}, {...tasks[1],due:'2026-02-31'}]));assert.equal(JSON.stringify(created.state),raw);});
+test('conflicting duplicate ID is rejected without overwriting',()=>assert.throws(()=>adapter.createMany(created.state,[{...tasks[0],title:'different'}])));
+test('invalid fields and missing task rejected',()=>{assert.throws(()=>adapter.edit(created.state,tasks[0].id,{area:'pessoal'}));assert.throws(()=>adapter.edit(created.state,tasks[0].id,{priority:'urgent'}));assert.throws(()=>adapter.complete(created.state,'missing'));});
+test('backup round trip preserves tasks, orders, finances and settings',()=>{const r=data.parseBackup(JSON.stringify(data.backup(created.state)));assert.deepEqual(r.tasks,created.state.tasks);assert.deepEqual(r.orders,created.state.orders);assert.deepEqual(r.finances,created.state.finances);assert.deepEqual(r.settings,created.state.settings);});
+test('save/load round trip uses original storage key',()=>{const map=new Map(),storage={setItem:(k,v)=>map.set(k,v),getItem:k=>map.has(k)?map.get(k):null};data.save(storage,created.state);assert.deepEqual(data.load(storage),created.state);});
+test('legacy backup restore preserves existing orders and financial data',()=>{const incoming=data.parseBackup({version:1,tasks});const restored=data.restore(state,incoming);assert.deepEqual(restored.orders,state.orders);assert.deepEqual(restored.finances,state.finances);assert.ok(restored.restorePoint);});
+console.log(JSON.stringify({checks,tasks:tasks.length,deviceTested:false,networkIntegration:false}));
